@@ -20,6 +20,7 @@
 - react로 구성된 웹 어플리케이션 성능 측정을 도와주는 서비스 : [React Scan](https://react-scan.com/)
 - code를 예쁘 스냅샷으로 찍어주는 vscode extention : [code snap](https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap)
 - css easing 마술사 : [Easing Wizard](https://easingwizard.com/)
+- beautiful components : [21st.dev](https://21st.dev/)
 
 ## 개발
 
