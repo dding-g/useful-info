@@ -21,6 +21,7 @@
 - code를 예쁘 스냅샷으로 찍어주는 vscode extention : [code snap](https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap)
 - css easing 마술사 : [Easing Wizard](https://easingwizard.com/)
 - beautiful components : [21st.dev](https://21st.dev/)
+- WebGPU로 웹 페이지 배경에 구름과 번개를 그리는 라이브러리: [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds)
 
 ## 개발
 
